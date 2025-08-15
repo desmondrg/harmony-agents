@@ -1,0 +1,93 @@
+datasets
+pretrained
+log
+checkpoints
+checkpoint
+.idea
+.DS_Store
+__pycache__
+**/__pycache__/
+**/.DS_Store
+#.env
+corpus
+downloaded_videos
+opencv_src
+live_streams
+stream_alerts
+archived_streams
+combined_streams
+yolo
+weights
+stream_main.log
+stream_metadata
+test_temp
+live_model_checkpoints
+tests
+Harmony-Security-Object-Dection-*
+harmony-security-object-detection-*
+runs
+temporal-shift-module
+**/**.pth
+**/**.rar
+**/**.rar.*
+transforms.py.*
+label_map.json
+model_checkpoints
+video_data
+test_train_splits
+rtsp_frames
+recordings
+test_recordings
+
+# Python bytecode
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+.python-version
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE specific files
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.spyderproject
+.spyproject
+.ropeproject
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# Documentation
+docs/_build/
+site/
+
+# Misc
+.cache/
+.hypothesis/
+.mypy_cache/
+*.log
+*.swp
+*.swo
+rec
+labels
+alerts
